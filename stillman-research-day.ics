@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stillman School of Business//Stillman Research Day 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:srd2027-20270205@enricoforti.github.io
+DTSTAMP:20261214T160000Z
+DTSTART:20270205T190000Z
+DTEND:20270205T213000Z
+SUMMARY:Stillman Research Day
+LOCATION:Jubilee Hall\, 4th Floor Atrium\, Seton Hall University\,
+  400 South Orange Avenue\, South Orange\, NJ 07079
+DESCRIPTION:Faculty research presentations and roundtables. A networking
+  reception begins at 4:30 p.m. ET.\nDetails and registration:
+  https://enricoforti.github.io/srd2027/
+URL:https://enricoforti.github.io/srd2027/
+END:VEVENT
+END:VCALENDAR
