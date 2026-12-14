@@ -46,11 +46,11 @@ All times are Eastern.
 
 | Time | Activity |
 | :--- | :--- |
-| **2:00–2:10 p.m.** | **Welcome and overview.** Enrico Forti introduces the day and explains how the roundtables will work. |
+| **2:00–2:10 p.m.** | **Welcome and overview.** Introduction and overview on the hackathon-style format |
 | **2:10–2:50 p.m.** | **Part 1. Research seed presentations.** Four faculty presenters introduce one seed each, with up to 10 minutes per presentation. |
 | **2:50–3:00 p.m.** | **Break and move to roundtables.** |
-| **3:00–4:10 p.m.** | **Part 2. Parallel roundtable discussions.** 25 minutes on research question and theoretical framing, 25 minutes on methods, data, and research design, and next steps. |
-| **4:10–4:30 p.m.** | **Roundtable report-backs and closing.** Each table shares a promising idea or next step. |
+| **3:00–4:10 p.m.** | **Part 2. Parallel roundtable discussions.** 30 minutes on research question and theoretical framing; 30 minutes on methods, data, and research design; 10 minutes on wrapping up and next steps. |
+| **4:10–4:30 p.m.** | **Roundtable report-backs and closing.** Reflections and wrap-up. |
 | **4:30 p.m.** | **Networking reception begins.** |
 
 ## Sign Up
