@@ -6,7 +6,9 @@ Please [pre-register by January 27, 2027](https://forms.cloud.microsoft/r/VRBahh
 
 [![Participant sign-up](https://img.shields.io/badge/Participant-Sign--up-informational?style=for-the-badge)](https://forms.cloud.microsoft/r/VRBahh5Y5F)
 
-An in person, hackathon-style event designed to catalyze new research by using a flipped format: 
+## Format
+
+A hackathon-style event designed to catalyze new research: 
 
 1. **Stillman faculty members** introduce research “seeds”:
 - a research question in search of an empirical strategy,
@@ -15,7 +17,7 @@ An in person, hackathon-style event designed to catalyze new research by using a
 
 2. We’ll then break into four small roundtables, one for each seed. **Participants (faculty and students)** brainstorm, match questions to data and methods, and sketch concrete next steps for publishable projects. By the end of this session, participants may have produced concrete next steps with potential collaborators—such as draft research designs or data-method pairings.
 
-**All welcome!** Faculty from other SHU schools/departments and scholars visiting from other institutions are also welcome to join. A few students with an interest in research may also be invited to join the discussion (Stillman School of Business sophomores and juniors are particularly encouraged to participate).
+**All welcome!** Faculty from other SHU schools/departments and scholars visiting from other institutions are welcome to join. A few students with an interest in research may also be invited to join the discussion (Stillman School of Business sophomores and juniors are particularly encouraged to participate).
 
 ## Organizers
 
