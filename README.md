@@ -1,7 +1,8 @@
 <h1>An opportunity to explore faculty research and meet new people</h1>
 
-**Friday, February 5, 2027 · 2:00–4:30 p.m. Eastern · Networking reception at 4:30 p.m.**<br>
-**In person at the Stillman School of Business, Jubilee Hall, 4th Floor Atrium**
+**Friday, February 5, 2027 · 2:00–4:30 p.m. · Jubilee Hall, 4th Floor Atrium · Networking reception at 4:30 p.m.**<br>
+
+Please [pre-register by January 27, 2027](https://forms.cloud.microsoft/r/VRBahh5Y5F) to help us plan roundtable assignments. Walk-ins are welcome.
 
 [![Participant sign-up](https://img.shields.io/badge/Participant-Sign--up-informational?style=for-the-badge)](https://forms.cloud.microsoft/r/VRBahh5Y5F)
 
